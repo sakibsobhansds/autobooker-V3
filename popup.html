@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Auto Ticket Booker</title>
+    <style>
+        body {
+            font-family:  Roboto, Arial, sans-serif;
+            width: 250px; 
+            padding: 10px;
+            background-color: #0067470d;
+            border: .5px solid #079D49;
+            margin: 0;
+        }
+        input[type="number"] {
+            width: 80%;
+            padding: 5px;
+            margin-bottom: 10px;
+            text-align: center;
+        }
+        button {
+            background: #006747;
+            color: #fff;
+            border: none;
+            padding: 10px;
+            cursor: pointer;
+            width: 100%;
+            text-transform: uppercase;
+            border-radius: 26px;
+        }
+        #train-selection { 
+            margin-bottom: 10px;
+            text-align: left; 
+        }
+        #train-selection label { 
+            display: inline-block; 
+            margin-bottom: 5px;
+        }
+        #trainList{
+            margin-bottom: 10px;
+        }
+        .ticket-quantity{
+            display: flex;
+            margin-bottom: 10px;
+        }
+        #trainList label{
+            display: flex;
+            align-items: center;
+            gap: 5px;
+            cursor: pointer;
+        }
+        #trainList label input{
+            margin: 0;
+        }
+    </style>
+</head>
+<body>
+    <h3>Auto Bookera</h3>
+    <label for="ticketCount" class="ticket-quantity">Tickets Quantity:</label>
+    <input type="number" id="ticketCount" min="1" value="4">
+    
+    <h4>Select a Train:</h4>
+    <div id="trainList"></div> <!-- Train options will be injected here -->
+
+    <button id="bookTickets">Start Booking</button>
+
+    <script src="popup.js"></script>
+</body>
+</html>
